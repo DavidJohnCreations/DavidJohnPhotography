@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadows of La Bahia | Official Book & Audiobook</title>
+    <!-- Load Tailwind CSS for clean, responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts: Cinzel/Playfair Display for literary titles, Inter for clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-stone-100 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-amber-500/30 selection:text-amber-200">
+
+    <!-- Subtle top accent bar -->
+    <div class="w-full h-1 bg-gradient-to-r from-stone-800 via-amber-600/80 to-stone-800"></div>
+
+    <!-- Main Centered Content Container -->
+    <main class="w-full max-w-xl mx-auto px-5 py-10 sm:py-16 flex flex-col items-center">
+
+        <!-- Brand / Author Header -->
+        <header class="text-center mb-8">
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-500/90 font-semibold mb-2">
+                DavidJohnPhotography
+            </p>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-stone-100 tracking-tight">
+                Shadows of La Bahia
+            </h1>
+        </header>
+
+        <!-- =====================================================================
+             SECTION 1: BOOK COVER PHOTO
+             Instructions: Upload your book cover image to your GitHub repo and 
+             replace 'cover.jpg' below with your exact file name (e.g., 'images/cover.jpg').
+        ====================================================================== -->
+        <section aria-label="Book Cover" class="w-full flex flex-col items-center mb-8">
+            <div class="relative w-64 sm:w-72 aspect-[2/3] rounded-xl overflow-hidden shadow-2xl shadow-black/80 ring-1 ring-stone-700/60 bg-gradient-to-br from-stone-800 via-stone-900 to-slate-950 flex items-center justify-center">
+                
+                <!-- BOOK COVER IMAGE: Update 'src' with your cover photo filename -->
+                <img 
+                    src="Shadows of La Bahia book cover.JPG" 
+                    alt="Shadows of La Bahia Book Cover" 
+                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.02]"
+                    onerror="this.style.display='none'; document.getElementById('cover-fallback').classList.remove('hidden');"
+                >
+
+                <!-- Automatic Literary Fallback (Displays cleanly until 'cover.jpg' is uploaded) -->
+                <div id="cover-fallback" class="hidden w-full h-full p-6 flex flex-col justify-between items-center text-center border-4 border-double border-amber-600/30 m-2 rounded-lg">
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-amber-500/80 mt-2">
+                        Historical Fiction
+                    </span>
+                    <div class="my-auto">
+                        <div class="w-10 h-px bg-amber-500/40 mx-auto mb-4"></div>
+                        <h2 class="font-serif text-2xl font-bold text-stone-100 leading-snug mb-2">
+                            Shadows of La Bahia
+                        </h2>
+                        <p class="font-serif italic text-xs text-stone-400">
+                            Cover Image Placeholder<br>(Shadows of La Bahia book cover.JPG)
+                        </p>
+                        <div class="w-10 h-px bg-amber-500/40 mx-auto mt-4"></div>
+                    </div>
+                    <span class="text-xs tracking-widest uppercase text-stone-400 mb-2">
+                        DavidJohnCreations
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 2: EPUB DOWNLOAD BUTTON
+             Instructions: Upload your .epub file to your GitHub repo and replace
+             'Shadows-of-La-Bahia.epub' in both 'href' and 'download' below.
+        ====================================================================== -->
+        <section aria-label="Ebook Download" class="w-full max-w-sm mb-12 flex flex-col items-center">
+            <!-- EPUB LINK: Update 'href' with your exact .epub file path -->
+            <a 
+                href="Shadows-of-La-Bahia.epub" 
+                download="Shadows-of-La-Bahia.epub"
+                onclick="showDownloadToast(event)"
+                class="w-full group flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-amber-600 hover:bg-amber-500 active:bg-amber-700 text-slate-950 font-semibold text-base shadow-lg shadow-amber-950/50 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:ring-offset-2 focus:ring-offset-slate-950"
+            >
+                <!-- Book / Download Icon -->
+                <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-y-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span>Download EPUB Edition</span>
+            </a>
+            <p class="text-xs text-stone-400 mt-2.5 text-center">
+                Compatible with Apple Books, Kindle, Kobo &amp; Nook
+            </p>
+        </section>
+
+        <!-- Divider -->
+        <div class="w-full flex items-center gap-4 mb-8">
+            <div class="h-px flex-1 bg-stone-800"></div>
+            <span class="text-xs uppercase tracking-[0.2em] text-stone-400 font-medium">
+                Audiobook Chapters
+            </span>
+            <div class="h-px flex-1 bg-stone-800"></div>
+        </div>
+
+        <!-- =====================================================================
+             SECTION 3: AUDIO CHAPTERS LIST
+             Instructions: Upload your audio files (e.g., chapter1.mp3, chapter2.mp3)
+             to your repository. To add more chapters, copy and paste a chapter
+             card block below and update the title and 'src' path.
+        ====================================================================== -->
+        <section aria-label="Audiobook Chapters" class="w-full space-y-4">
+
+            <!-- START OF CHAPTER 1 BLOCK -->
+            <article class="w-full bg-stone-900/90 border border-stone-800/90 rounded-2xl p-5 shadow-lg transition-colors hover:border-stone-700">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <span class="text-[11px] uppercase tracking-widest text-amber-500 font-semibold block">
+                            Part I
+                        </span>
+                        <h2 class="font-serif text-xl font-semibold text-stone-100">
+                            Chapter 1
+                        </h2>
+                    </div>
+                    <!-- Subtle Audio Wave Icon -->
+                    <div class="w-9 h-9 rounded-full bg-stone-800/80 flex items-center justify-center text-amber-500/90" aria-hidden="true">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 3v18a1 1 0 01-2 0V3a1 1 0 012 0zm4 4v10a1 1 0 01-2 0V7a1 1 0 012 0zm-8 2v6a1 1 0 01-2 0V9a1 1 0 012 0zm12 1v4a1 1 0 01-2 0v-4a1 1 0 012 0zM4 10v4a1 1 0 01-2 0v-4a1 1 0 012 0z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- CHAPTER 1 AUDIO FILE: Replace 'Shadows chapter 1.mp3' with your exact audio file path -->
+                <audio controls preload="metadata" class="w-full rounded-lg focus:outline-none">
+                    <source src="chapter1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+            <!-- END OF CHAPTER 1 BLOCK -->
+
+
+            <!-- =================================================================
+                 TEMPLATE FOR FUTURE CHAPTERS (Copy, paste, and uncomment below)
+                 
+                 1. Copy everything between START OF CHAPTER TEMPLATE and END.
+                 2. Paste it right below this comment block.
+                 3. Remove the comment tags around the <article> block.
+                 4. Change "Chapter 2" and src="chapter2.mp3" to match your file.
+            ================================================================== -->
+
+            <!-- START OF CHAPTER TEMPLATE
+            <article class="w-full bg-stone-900/90 border border-stone-800/90 rounded-2xl p-5 shadow-lg transition-colors hover:border-stone-700">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <span class="text-[11px] uppercase tracking-widest text-amber-500 font-semibold block">
+                            Part II
+                        </span>
+                        <h2 class="font-serif text-xl font-semibold text-stone-100">
+                            Chapter 2
+                        </h2>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-stone-800/80 flex items-center justify-center text-amber-500/90" aria-hidden="true">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 3v18a1 1 0 01-2 0V3a1 1 0 012 0zm4 4v10a1 1 0 01-2 0V7a1 1 0 012 0zm-8 2v6a1 1 0 01-2 0V9a1 1 0 012 0zm12 1v4a1 1 0 01-2 0v-4a1 1 0 012 0zM4 10v4a1 1 0 01-2 0v-4a1 1 0 012 0z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <audio controls preload="metadata" class="w-full rounded-lg focus:outline-none">
+                    <source src="chapter2.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+            END OF CHAPTER TEMPLATE -->
+
+        </section>
+
+    </main>
+
+    <!-- Non-intrusive status toast for download feedback -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-stone-800 text-stone-100 border border-stone-700 px-4 py-2.5 rounded-full text-xs font-medium shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
+        Downloading Shadows of La Bahia (EPUB)...
+    </div>
+
+    <!-- Footer -->
+    <footer class="w-full text-center py-8 px-4 border-t border-stone-900 text-xs text-stone-500">
+        <p>&copy; <span id="year"></span> DavidJohnCreations &bull; DavidJohnPhotography. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Automatically set current copyright year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Pause other audio players if multiple chapters are added later
+        document.addEventListener('play', function(e) {
+            const audios = document.getElementsByTagName('audio');
+            for (let i = 0; i < audios.length; i++) {
+                if (audios[i] !== e.target) {
+                    audios[i].pause();
+                }
+            }
+        }, true);
+
+        // Show subtle confirmation message when EPUB download is clicked
+        function showDownloadToast() {
+            const toast = document.getElementById('toast');
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
