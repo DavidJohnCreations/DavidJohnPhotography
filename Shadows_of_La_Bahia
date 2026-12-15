@@ -52,7 +52,7 @@
                 
                 <!-- BOOK COVER IMAGE: Update 'src' with your cover photo filename -->
                 <img 
-                    src="cover.jpg" 
+                    src="Shadows of La Bahia book cover.JPG" 
                     alt="Shadows of La Bahia Book Cover" 
                     class="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.02]"
                     onerror="this.style.display='none'; document.getElementById('cover-fallback').classList.remove('hidden');"
@@ -69,7 +69,7 @@
                             Shadows of La Bahia
                         </h2>
                         <p class="font-serif italic text-xs text-stone-400">
-                            Cover Image Placeholder<br>(Upload cover.jpg)
+                            Cover Image Placeholder<br>(Shadows of La Bahia book cover.JPG)
                         </p>
                         <div class="w-10 h-px bg-amber-500/40 mx-auto mt-4"></div>
                     </div>
@@ -140,7 +140,7 @@
                     </div>
                 </div>
 
-                <!-- CHAPTER 1 AUDIO FILE: Replace 'chapter1.mp3' with your exact audio file path -->
+                <!-- CHAPTER 1 AUDIO FILE: Replace 'Shadows chapter 1.mp3' with your exact audio file path -->
                 <audio controls preload="metadata" class="w-full rounded-lg focus:outline-none">
                     <source src="chapter1.mp3" type="audio/mpeg">
                     Your browser does not support the audio element.
